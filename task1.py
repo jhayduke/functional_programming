@@ -10,18 +10,18 @@ movies = [
 
 # ==================Task 1a: Movie Sorting====================
 
-# # TODO: Sort movies by rating (highest first)
-# by_rating = sorted(movies, key=lambda x: x['rating'], reverse=True)
+# TODO: Sort movies by rating (highest first)
+by_rating = sorted(movies, key=lambda x: x['rating'], reverse=True)
                    
 
-# # TODO: Sort movies by year (newest first) 
-# by_year = sorted(movies, key=lambda x: x['year'], reverse=True  )
+# TODO: Sort movies by year (newest first) 
+by_year = sorted(movies, key=lambda x: x['year'], reverse=True  )
                  
 
 
-# # Test your sorting
-# print("Highest rated:", by_rating[0]['title'])
-# print("Newest movie:", by_year[0]['title'])
+# Test your sorting
+print("Highest rated:", by_rating[0]['title'])
+print("Newest movie:", by_year[0]['title'])
 
 
 
